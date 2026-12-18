@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Lumen Atelier">
+  <rect width="64" height="64" rx="12" fill="#06070a"/>
+  <g fill="none" stroke="#74e0f5" stroke-width="2">
+    <rect x="8" y="8" width="48" height="48" rx="4"/>
+    <rect x="18" y="18" width="28" height="28" rx="3" opacity=".8"/>
+    <rect x="27" y="27" width="10" height="10" rx="1.5" opacity=".6"/>
+  </g>
+</svg>
